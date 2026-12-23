@@ -1,49 +1,89 @@
-# 🌐 Meu Site IA – Ferramentas de Inteligência Artificial para Estudantes
+# 🌐 Meu Site IA – Ferramentas de Inteligência Artificial para Estudos
 
-Este projeto reúne as principais ferramentas de **Inteligência Artificial (IA)** voltadas para facilitar os estudos, pesquisas e a produtividade de estudantes e professores. O site apresenta uma interface intuitiva com **cards interativos**, cada um direcionando para uma ferramenta útil e gratuita ou freemium.
+Este projeto reúne uma curadoria atualizada das principais ferramentas de **Inteligência Artificial (IA)** voltadas para facilitar os estudos, a pesquisa científica, a análise de dados e a produtividade de estudantes, pesquisadores e professores.
 
 ## 🧠 Funcionalidades
 
-- Lista atualizada com ferramentas de IA úteis para o ambiente acadêmico
-- Interface amigável e responsiva
-- Cards com descrição, imagem e link direto
-- Estilo moderno com botão interativo em cada ferramenta
+- Catálogo com **43 ferramentas de IA** voltadas ao ambiente acadêmico
+- **Busca em tempo real** por nome, descrição, categoria ou palavra-chave (sem sensibilidade a acentos)
+- **Filtros interativos por categoria** e filtro rápido de **Novidades**
+- Interface moderna, acessível e responsiva em HTML5, CSS3 e JavaScript puro (100% compatível com GitHub Pages)
 - Ícones de redes sociais e informações de contato do autor
 
 ## 🔗 Acesse agora
 
-Você pode acessar o site diretamente por aqui (se hospedado no GitHub Pages ou outro):
 > https://luizfr-jr.github.io/meu-site-ia/
 
 ## 🛠️ Tecnologias Utilizadas
 
-- HTML5
-- CSS3
-- Font Awesome (ícones)
-- GitHub Pages (para deploy)
+- HTML5 semântico
+- CSS3 moderno (Grid, Flexbox e design system responsivo)
+- JavaScript Vanilla (renderização dinâmica, busca e filtros)
+- Font Awesome & Google Fonts
+- GitHub Pages
 
-## 📚 Ferramentas listadas
+## 📚 Ferramentas listadas (43)
 
-- ChatGPT
-- Leonardo AI
+### Pesquisa Acadêmica (13)
 - SciSpace
-- DeepSeek
-- NoteBookLM
 - Elicit
 - Consensus
-- DeepL
-- Napkin
-- Heurística
+- Semantic Scholar
+- Ai2 Asta *(antigos PaperFinder e ScholarQA)*
+- Scite.ai
+- Undermind
+- Connected Papers
+- Anara *(antigo Unriddle)*
+- ResearchRabbit
+- Litmaps
+- Bohrium
+- STORM (Stanford)
+
+### Assistentes & Agentes (12)
+- ChatGPT
+- Gemini
+- Claude
+- Perplexity
+- DeepSeek
 - Microsoft Copilot
 - Qwen
-- Bohrium
+- Manus
+- GenSpark
+- Google AI Studio
+- Kimi
+- Grok
+
+### Estudo & Anotações (5)
+- Gemini Notebook *(antigo NotebookLM)*
+- Avidnote
+- RemNote
+- Knowt
+- TurboScribe
+
+### Escrita & Idiomas (4)
+- DeepL
+- Paperpal
+- Jenni AI
+- LanguageTool
+
+### Dados & Exatas (2)
+- Julius AI
+- Wolfram Alpha
+
+### Slides & Visual (7)
+- Gamma
+- Presentations.AI
+- Canva (Estúdio Mágico)
+- Napkin
+- Heurística
 - GitMind
-- Perplexity AI
-- Gemini
+- Leonardo AI
 
 ## 🚀 Como usar localmente
 
 ```bash
 git clone https://github.com/luizfr-jr/meu-site-ia.git
 cd meu-site-ia
-abrir o arquivo index.html no navegador
+# Abra o arquivo index.html no navegador ou rode um servidor local:
+python3 -m http.server 8000
+```
