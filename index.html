@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ferramentas de IA para Estudos | Curadoria Acadêmica</title>
     <meta name="description" content="Curadoria atualizada das principais ferramentas de Inteligência Artificial para estudantes, pesquisadores e professores: pesquisa acadêmica, escrita, análise de dados, flashcards, apresentações e assistentes.">
-    <link rel="icon" type="image/png" href="Img/favicon.png">
+    <meta name="theme-color" content="#0f2957">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="IA Estudos">
+
+    <!-- Favicons modernos e PWA -->
+    <link rel="icon" type="image/svg+xml" href="Img/favicon.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="Img/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="Img/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
 
     <!-- Tipografia -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,11 +31,21 @@
 <body>
     <header class="site-header">
         <div class="header-inner">
-            <div class="header-text">
-                <h1>Ferramentas de IA para Estudos</h1>
-                <p class="subtitle">
-                    Curadoria de Inteligência Artificial para estudantes, pesquisadores e professores — da revisão de literatura à análise de dados, escrita científica e apresentações.
-                </p>
+            <div class="header-top">
+                <div class="header-brand">
+                    <img src="Img/favicon.svg" alt="" class="brand-mark" width="52" height="52" aria-hidden="true">
+                    <div class="header-text">
+                        <h1>Ferramentas de IA para Estudos</h1>
+                        <p class="subtitle">
+                            Curadoria de Inteligência Artificial para estudantes, pesquisadores e professores — da revisão de literatura à análise de dados, escrita científica e apresentações.
+                        </p>
+                    </div>
+                </div>
+
+                <button type="button" id="install-app-btn" class="install-app-btn" hidden>
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                    <span>Instalar app</span>
+                </button>
             </div>
 
             <div class="controls-bar" role="search">

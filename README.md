@@ -7,6 +7,7 @@ Este projeto reúne uma curadoria atualizada das principais ferramentas de **Int
 - Catálogo com **43 ferramentas de IA** voltadas ao ambiente acadêmico
 - **Busca em tempo real** por nome, descrição, categoria ou palavra-chave (sem sensibilidade a acentos)
 - **Filtros interativos por categoria** e filtro rápido de **Novidades**
+- **PWA (Progressive Web App)**: instalável no celular e no computador, com ícones vetoriais/adaptativos (`maskable` e Apple Touch) e **funcionamento offline** via Service Worker
 - Interface moderna, acessível e responsiva em HTML5, CSS3 e JavaScript puro (100% compatível com GitHub Pages)
 - Ícones de redes sociais e informações de contato do autor
 
@@ -18,7 +19,8 @@ Este projeto reúne uma curadoria atualizada das principais ferramentas de **Int
 
 - HTML5 semântico
 - CSS3 moderno (Grid, Flexbox e design system responsivo)
-- JavaScript Vanilla (renderização dinâmica, busca e filtros)
+- JavaScript Vanilla (renderização dinâmica, busca, filtros e instalação PWA)
+- PWA (`manifest.webmanifest` + Service Worker `sw.js` + favicon SVG/ICO/PNG)
 - Font Awesome & Google Fonts
 - GitHub Pages
 

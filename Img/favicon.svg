@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="32" y1="24" x2="480" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f2957"/>
+      <stop offset="55%" stop-color="#17418a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="top-glow" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spark-grad" x1="256" y1="92" x2="256" y2="268" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo squircle -->
+  <rect width="512" height="512" rx="116" fill="url(#bg-grad)"/>
+  <rect width="512" height="512" rx="116" fill="url(#top-glow)"/>
+  <rect x="6" y="6" width="500" height="500" rx="110" stroke="#ffffff" stroke-opacity="0.14" stroke-width="6"/>
+
+  <!-- Centelha principal de IA -->
+  <path
+    d="M256 88C264 144 292 172 348 180C292 188 264 216 256 272C248 216 220 188 164 180C220 172 248 144 256 88Z"
+    fill="url(#spark-grad)"
+  />
+
+  <!-- Centelha secundária -->
+  <path
+    d="M362 94C366 112 374 120 392 124C374 128 366 136 362 154C358 136 350 128 332 124C350 120 358 112 362 94Z"
+    fill="#7dd3fc"
+  />
+
+  <!-- Livro aberto estilizado (estudos & academia) -->
+  <path
+    d="M242 402C206 378 158 372 114 382C105 384 98 377 98 368V286C98 278 104 271 112 269C162 258 210 272 242 302V402Z"
+    fill="#ffffff"
+  />
+  <path
+    d="M270 402C306 378 354 372 398 382C407 384 414 377 414 368V286C414 278 408 271 400 269C350 258 302 272 270 302V402Z"
+    fill="#ffffff"
+    fill-opacity="0.92"
+  />
+</svg>

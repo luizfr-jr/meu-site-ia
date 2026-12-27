@@ -1,0 +1,34 @@
+{
+  "name": "Ferramentas de IA para Estudos",
+  "short_name": "IA Estudos",
+  "description": "Curadoria de Inteligência Artificial para estudantes, pesquisadores e professores: pesquisa científica, escrita, análise de dados, flashcards e apresentações.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f2957",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./Img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./Img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./Img/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
