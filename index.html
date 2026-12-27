@@ -27,6 +27,29 @@
 
     <!-- Estilos -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Analytics 4 (com Google Consent Mode v2 para LGPD) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+
+        var savedConsent = null;
+        try {
+            savedConsent = localStorage.getItem("ia_estudos_cookie_consent");
+        } catch (e) {}
+
+        gtag("consent", "default", {
+            analytics_storage: savedConsent === "granted" ? "granted" : "denied",
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            wait_for_update: 500
+        });
+
+        gtag("js", new Date());
+        gtag("config", "G-FVEY3EKSS4", { anonymize_ip: true });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FVEY3EKSS4"></script>
 </head>
 <body>
     <header class="site-header">
@@ -117,9 +140,32 @@
                 Criado por <strong>Prof. Dr. Luiz Fernando Rodrigues Junior</strong> &bull; Contato:
                 <a href="mailto:luiz.fernando@ufn.edu.br">luiz.fernando@ufn.edu.br</a>
             </p>
-            <p class="footer-copy">&copy; 2026 Todos os direitos reservados.</p>
+            <p class="footer-copy">
+                &copy; 2026 Todos os direitos reservados. &bull;
+                <button type="button" id="open-cookie-prefs" class="footer-link-btn">Preferências de cookies</button>
+            </p>
         </div>
     </footer>
+
+    <!-- Banner discreto de consentimento de cookies (LGPD) -->
+    <aside
+        id="cookie-banner"
+        class="cookie-banner"
+        role="dialog"
+        aria-live="polite"
+        aria-label="Preferências de cookies"
+        hidden
+    >
+        <div class="cookie-banner-content">
+            <p class="cookie-banner-text">
+                Usamos cookies do <strong>Google Analytics</strong> apenas para acompanhar acessos, regiões e quais ferramentas de IA são mais úteis nos estudos — sem anúncios.
+            </p>
+            <div class="cookie-banner-actions">
+                <button type="button" id="cookie-reject" class="cookie-btn cookie-btn-reject">Recusar</button>
+                <button type="button" id="cookie-accept" class="cookie-btn cookie-btn-accept">Aceitar</button>
+            </div>
+        </div>
+    </aside>
 
     <script src="script.js"></script>
 </body>

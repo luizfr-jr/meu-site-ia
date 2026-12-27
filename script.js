@@ -417,6 +417,12 @@ function getCategoryCount(categoryId) {
     return TOOLS.filter((tool) => tool.category === categoryId).length;
 }
 
+function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === "function") {
+        window.gtag("event", eventName, params);
+    }
+}
+
 function renderCategoryFilters() {
     categoryFiltersEl.innerHTML = "";
 
@@ -437,8 +443,14 @@ function renderCategoryFilters() {
 
         button.append(labelSpan, countSpan);
         button.addEventListener("click", () => {
-            state.category = cat.id;
-            updateUI();
+            if (state.category !== cat.id) {
+                state.category = cat.id;
+                trackEvent("filter_category", {
+                    category_id: cat.id,
+                    category_label: cat.label
+                });
+                updateUI();
+            }
         });
 
         categoryFiltersEl.appendChild(button);
@@ -544,6 +556,14 @@ function createCardElement(tool) {
     link.rel = "noopener noreferrer";
     link.className = "botao";
     link.innerHTML = `<span>Acessar</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>`;
+    link.addEventListener("click", () => {
+        trackEvent("select_tool", {
+            tool_name: tool.name,
+            tool_category: CATEGORY_LABELS[tool.category] || tool.category,
+            tool_url: tool.url,
+            is_new: Boolean(tool.isNew)
+        });
+    });
 
     footer.appendChild(link);
     article.append(header, desc, footer);
@@ -586,9 +606,19 @@ function updateUI() {
     cardsContainerEl.hidden = shown === 0;
 }
 
+let searchDebounceTimer = null;
+
 searchInput.addEventListener("input", (event) => {
     state.query = event.target.value;
     updateUI();
+
+    clearTimeout(searchDebounceTimer);
+    const term = state.query.trim();
+    if (term.length >= 2) {
+        searchDebounceTimer = setTimeout(() => {
+            trackEvent("search", { search_term: term });
+        }, 800);
+    }
 });
 
 clearSearchBtn.addEventListener("click", () => {
@@ -600,6 +630,7 @@ clearSearchBtn.addEventListener("click", () => {
 
 toggleNewBtn.addEventListener("click", () => {
     state.onlyNew = !state.onlyNew;
+    trackEvent("toggle_new_tools", { enabled: state.onlyNew });
     updateUI();
 });
 
@@ -613,6 +644,60 @@ resetFiltersBtn.addEventListener("click", () => {
 
 renderCategoryFilters();
 updateUI();
+
+// --- LGPD: Consentimento de cookies (Google Consent Mode v2) ---
+const CONSENT_STORAGE_KEY = "ia_estudos_cookie_consent";
+const cookieBannerEl = document.getElementById("cookie-banner");
+const cookieAcceptBtn = document.getElementById("cookie-accept");
+const cookieRejectBtn = document.getElementById("cookie-reject");
+const openCookiePrefsBtn = document.getElementById("open-cookie-prefs");
+
+function getStoredConsent() {
+    try {
+        return localStorage.getItem(CONSENT_STORAGE_KEY);
+    } catch {
+        return null;
+    }
+}
+
+function applyCookieConsent(status) {
+    try {
+        localStorage.setItem(CONSENT_STORAGE_KEY, status);
+    } catch {
+        // Ignora caso localStorage esteja indisponível
+    }
+
+    if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", {
+            analytics_storage: status === "granted" ? "granted" : "denied",
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied"
+        });
+    }
+
+    if (cookieBannerEl) {
+        cookieBannerEl.hidden = true;
+    }
+}
+
+if (cookieBannerEl && !getStoredConsent()) {
+    cookieBannerEl.hidden = false;
+}
+
+if (cookieAcceptBtn) {
+    cookieAcceptBtn.addEventListener("click", () => applyCookieConsent("granted"));
+}
+
+if (cookieRejectBtn) {
+    cookieRejectBtn.addEventListener("click", () => applyCookieConsent("denied"));
+}
+
+if (openCookiePrefsBtn && cookieBannerEl) {
+    openCookiePrefsBtn.addEventListener("click", () => {
+        cookieBannerEl.hidden = false;
+    });
+}
 
 // --- PWA: Service Worker e instalação do app ---
 const installAppBtn = document.getElementById("install-app-btn");
@@ -631,7 +716,8 @@ if (installAppBtn) {
         if (!deferredInstallPrompt) return;
         deferredInstallPrompt.prompt();
         try {
-            await deferredInstallPrompt.userChoice;
+            const choice = await deferredInstallPrompt.userChoice;
+            trackEvent("pwa_install", { outcome: choice?.outcome || "unknown" });
         } finally {
             deferredInstallPrompt = null;
             installAppBtn.hidden = true;

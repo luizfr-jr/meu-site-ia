@@ -8,6 +8,7 @@ Este projeto reúne uma curadoria atualizada das principais ferramentas de **Int
 - **Busca em tempo real** por nome, descrição, categoria ou palavra-chave (sem sensibilidade a acentos)
 - **Filtros interativos por categoria** e filtro rápido de **Novidades**
 - **PWA (Progressive Web App)**: instalável no celular e no computador, com ícones vetoriais/adaptativos (`maskable` e Apple Touch) e **funcionamento offline** via Service Worker
+- **Métricas de uso (Google Analytics 4)** com **Google Consent Mode v2 (LGPD)**, banner discreto de cookies e rastreamento de cliques por ferramenta, filtros e buscas
 - Interface moderna, acessível e responsiva em HTML5, CSS3 e JavaScript puro (100% compatível com GitHub Pages)
 - Ícones de redes sociais e informações de contato do autor
 
@@ -19,8 +20,9 @@ Este projeto reúne uma curadoria atualizada das principais ferramentas de **Int
 
 - HTML5 semântico
 - CSS3 moderno (Grid, Flexbox e design system responsivo)
-- JavaScript Vanilla (renderização dinâmica, busca, filtros e instalação PWA)
+- JavaScript Vanilla (renderização dinâmica, busca, filtros, consentimento LGPD e instalação PWA)
 - PWA (`manifest.webmanifest` + Service Worker `sw.js` + favicon SVG/ICO/PNG)
+- Google Analytics 4 (Consent Mode v2)
 - Font Awesome & Google Fonts
 - GitHub Pages
 
