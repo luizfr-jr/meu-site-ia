@@ -1,5 +1,7 @@
 # 🌐 Meu Site IA – Ferramentas de Inteligência Artificial para Estudos
 
+> **Versão atual:** `v3.0.0` *(Dezembro de 2026)* — Catálogo PWA instalável com 43 ferramentas de IA, busca e filtros por categoria, Google Analytics 4 (LGPD) e equipe UFN.
+
 Este projeto reúne uma curadoria atualizada das principais ferramentas de **Inteligência Artificial (IA)** voltadas para facilitar os estudos, a pesquisa científica, a análise de dados e a produtividade de estudantes, pesquisadores e professores.
 
 ## 🧠 Funcionalidades
