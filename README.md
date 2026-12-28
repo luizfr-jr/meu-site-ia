@@ -26,6 +26,12 @@ Este projeto reúne uma curadoria atualizada das principais ferramentas de **Int
 - Font Awesome & Google Fonts
 - GitHub Pages
 
+## 👥 Equipe e Autoria (UFN)
+
+- **Prof. Dr. Luiz Fernando Rodrigues Junior** — Coordenação (Universidade Franciscana – UFN)
+- **Kalleby** — Graduando em Engenharia Biomédica (UFN)
+- **Francisco** — Mestrando do Programa de Pós-Graduação em Saúde Materno Infantil (PPGSMI – UFN)
+
 ## 📚 Ferramentas listadas (43)
 
 ### Pesquisa Acadêmica (13)

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se utilizar este catálogo web (PWA) em disciplinas, pesquisas ou publicações, cite como abaixo."
+title: "Meu Site IA: Catálogo Web (PWA) de Ferramentas de Inteligência Artificial para Estudos e Pesquisa Acadêmica"
+type: software
+authors:
+  - family-names: "Rodrigues Junior"
+    given-names: "Luiz Fernando"
+    email: "luiz.fernando@ufn.edu.br"
+    affiliation: "Universidade Franciscana (UFN)"
+  - name: "Kalleby"
+    affiliation: "Curso de Engenharia Biomédica, Universidade Franciscana (UFN)"
+  - name: "Francisco"
+    affiliation: "Programa de Pós-Graduação em Saúde Materno Infantil (PPGSMI), Universidade Franciscana (UFN)"
+repository-code: "https://github.com/luizfr-jr/meu-site-ia"
+url: "https://luizfr-jr.github.io/meu-site-ia/"
+keywords:
+  - "Inteligência Artificial"
+  - "Tecnologias Educacionais"
+  - "Pesquisa Científica"
+  - "Progressive Web App"
+  - "Curadoria Digital"
+  - "Ensino Superior"
+version: "2.0.0"
+date-released: "2026-12-27"

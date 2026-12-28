@@ -1,4 +1,4 @@
-const CACHE_NAME = "ia-estudos-pwa-v2";
+const CACHE_NAME = "ia-estudos-pwa-v3";
 
 const APP_SHELL = [
     "./",

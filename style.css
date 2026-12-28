@@ -595,6 +595,16 @@ body {
     text-decoration: underline;
 }
 
+.footer-team {
+    font-size: 0.86rem;
+    color: rgba(248, 250, 252, 0.78);
+}
+
+.footer-team strong {
+    color: #f8fafc;
+    font-weight: 600;
+}
+
 .footer-copy {
     font-size: 0.82rem;
     color: rgba(248, 250, 252, 0.6);
